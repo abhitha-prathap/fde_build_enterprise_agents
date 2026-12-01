@@ -1,0 +1,129 @@
+# Building Enterprise Multi-Agent Systems on Google Cloud
+
+[![Agent Development Kit](https://img.shields.io/badge/Google-ADK_2.0-4285F4?logo=google&logoColor=white)](https://google.github.io/adk-docs/)
+[![Google Cloud Platform](https://img.shields.io/badge/GCP-Vertex_AI-34A853?logo=google-cloud&logoColor=white)](https://cloud.google.com/vertex-ai)
+[![Protocol: A2A](https://img.shields.io/badge/Protocol-Agent--to--Agent_(A2A)-FBBC05)](https://github.com/google/a2a)
+[![Protocol: MCP](https://img.shields.io/badge/Protocol-Model_Context_Protocol_(MCP)-EA4335)](https://modelcontextprotocol.io/)
+
+This repository contains the architecture, step-by-step implementation guide, and high-level design (HLD) for building an **Enterprise Multi-Agent Code Assistant** on Google Cloud Platform. 
+
+The system unifies fragmented developer knowledge—across internal incident databases, architecture decision records, engineering runbooks, cloud documentation, and open-source communities—into a single, source-attributed resolution engine.
+
+---
+
+## 📖 Quick Links
+- **[Full Lab Manual & Step-by-Step Implementation Guide](LAB_MANUAL.md)**
+- **[High-Level Architecture & Workflow](LAB_MANUAL.md#2-high-level-design-hld--architectural-workflow)**
+- **[Verification & Testing Runbook](LAB_MANUAL.md#5-verification--validation-runbook)**
+
+---
+
+## 🏛️ System Architecture
+
+```mermaid
+flowchart TD
+    subgraph Client_Layer ["Client & Interface Layer"]
+        User(["Enterprise Engineer / User"])
+        GeminiApp["Gemini Enterprise App\n(Agent Registry)"]
+        CLI["agents-cli / Terminal"]
+    end
+
+    subgraph Root_Orchestrator ["Root Agent: Code Assist Orchestrator (Vertex AI Agent Runtime)"]
+        Intake["query_extractor Node\n(Distills Error & Loads Artifacts)"]
+        MergeNode{{"JoinNode ('merge')\n(Synchronization Barrier)"}}
+        Synthesizer["code_assist_synthesizer Node\n(Prioritizes Internal > Official > Community)"]
+    end
+
+    subgraph Specialist_Agents ["Specialized Sub-Agents (A2A & In-Process)"]
+        subgraph Local_Specialist ["In-Process Specialist"]
+            ManualAgent["manual_search_agent"]
+            VAIS[("Vertex AI Search\nEngineering Handbook")]
+            DKMCP["Developer Knowledge MCP\n(Official Google Docs)"]
+            SkillReg[("GCP Skill Registry\nusing-developer-knowledge-mcp")]
+        end
+
+        subgraph Remote_A2A_Agents ["Remote A2A Specialists"]
+            GHAgent["github_agent\n(Vertex AI Reasoning Engine)"]
+            CopilotMCP["GitHub Copilot MCP"]
+            
+            SEAgent["stackexchange_agent\n(LangGraph on Cloud Run)"]
+            SETool["StackExchangeTool"]
+
+            BQAgent["bq-agent\n(ADK on GKE + Workload Identity)"]
+            BQVector[("BigQuery VECTOR_SEARCH\ncode_assist_bugs.known_bugs")]
+            EmbedModel["Vertex AI text-embedding-004"]
+
+            SFAgent["salesforce-agent\n(ADK on Cloud Run)"]
+            SFAuth["2-Legged OAuth2 / SOSL"]
+            SFDoc[("Salesforce Files\nContentVersion (ADRs)")]
+            MemBank[("Vertex AI Memory Bank\nAgent Engine (user_id scoped)")]
+        end
+    end
+
+    User -->|Prompts / Incidents| GeminiApp
+    User -->|CLI Invocations| CLI
+    GeminiApp -->|Invoke Agent| Root_Orchestrator
+    CLI -->|Invoke Agent| Root_Orchestrator
+
+    Root_Orchestrator --> Intake
+    Intake -->|clean_query| GHAgent
+    Intake -->|clean_query| SEAgent
+    Intake -->|clean_query| BQAgent
+    Intake -->|clean_query| SFAgent
+    Intake -->|clean_query| ManualAgent
+
+    ManualAgent --> VAIS
+    ManualAgent --> DKMCP
+    ManualAgent --> SkillReg
+
+    GHAgent --> CopilotMCP
+    SEAgent --> SETool
+    BQAgent --> EmbedModel
+    BQAgent --> BQVector
+    SFAgent --> SFAuth
+    SFAuth --> SFDoc
+    SFAgent <-->|Preload & Add Session| MemBank
+
+    GHAgent -->|github_findings| MergeNode
+    SEAgent -->|stackexchange_findings| MergeNode
+    BQAgent -->|bug_findings| MergeNode
+    SFAgent -->|salesforce_findings| MergeNode
+    ManualAgent -->|manual_findings| MergeNode
+
+    MergeNode --> Synthesizer
+    Synthesizer -->|Unified Cited Resolution| GeminiApp
+    Synthesizer -->|Unified Cited Resolution| CLI
+```
+
+---
+
+## 🚀 Key Modules Covered
+
+1. **Vertex AI Search (Discovery Engine)**: Ingestion and ground-truth search over unstructured engineering manuals and runbooks.
+2. **GitHub Copilot Agent**: Deployed on Vertex AI Agent Runtime (Reasoning Engine), integrating with GitHub Copilot MCP.
+3. **Stack Exchange Agent**: A deterministic LangGraph pipeline packaged with `a2a-sdk` 1.x and deployed to Cloud Run.
+4. **Skill Registry & Dynamic Discovery**: GCP Skill Registry deployment for on-demand skill loading (`using-developer-knowledge-mcp`).
+5. **BigQuery Vector Search Agent**: Running on Google Kubernetes Engine (GKE) with Workload Identity, executing cosine similarity search over incident embeddings using `text-embedding-004`.
+6. **Gemini Enterprise Publishing**: Centralizing multi-agent workflows into enterprise agent registries.
+7. **Salesforce Files & SOSL Search**: 2-Legged OAuth (client credentials) integration to search corporate ADRs in `.docx`, `.pdf`, `.txt`, and `.md` formats.
+8. **Long-Term Memory with Vertex AI Memory Bank**: Preserving durable developer facts and architectural preferences across separate conversations scoped by real user identities.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Frameworks**: Google Agent Development Kit (ADK 2.0), LangChain / LangGraph, FastAPI, Starlette.
+- **Protocols**: Agent-to-Agent (A2A) v1.0 & v0.3 compatibility, Model Context Protocol (MCP).
+- **Google Cloud Services**:
+  - Vertex AI Agent Runtime (Reasoning Engines)
+  - Vertex AI Memory Bank (Agent Engines)
+  - Vertex AI Search / Discovery Engine
+  - BigQuery `VECTOR_SEARCH`
+  - Google Kubernetes Engine (GKE)
+  - Cloud Run & Cloud Build
+  - GCP Skill Registry
+- **LLM / Embedding Models**: Gemini 3.5 Flash, `text-embedding-004`.
+
+---
+
+For complete step-by-step commands, configurations, and deep-dive code walkthroughs, read the **[Comprehensive Lab Manual](LAB_MANUAL.md)**.
