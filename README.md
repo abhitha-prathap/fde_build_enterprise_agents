@@ -12,9 +12,17 @@ The system unifies fragmented developer knowledge—across internal incident dat
 ---
 
 ## 📖 Quick Links
-- **[Full Lab Manual & Step-by-Step Implementation Guide](LAB_MANUAL.md)**
-- **[High-Level Architecture & Workflow](LAB_MANUAL.md#2-high-level-design-hld--architectural-workflow)**
-- **[Verification & Testing Runbook](LAB_MANUAL.md#5-verification--validation-runbook)**
+
+### Lab 1 — Build Enterprise Agents
+- **[Lab 1: Full Lab Manual & Step-by-Step Implementation Guide](LAB_MANUAL.md)**
+- **[Lab 1: High-Level Architecture & Workflow](LAB_MANUAL.md#2-high-level-design-hld--architectural-workflow)**
+- **[Lab 1: Verification & Testing Runbook](LAB_MANUAL.md#5-verification--validation-runbook)**
+
+### Lab 2 — Agent Identity Foundations & Auth Manager
+- **[Lab 2: Agent Identity Lab Manual, HLD & Architectural Workflows](LAB2_AGENT_IDENTITY_MANUAL.md)**
+- **[Lab 2: High-Level Design (SPIFFE Identity vs. Cloud Run SA)](LAB2_AGENT_IDENTITY_MANUAL.md#2-high-level-design-hld)**
+- **[Lab 2: End-to-End Architectural Sequence Workflows](LAB2_AGENT_IDENTITY_MANUAL.md#3-architectural-workflows)**
+- **[Lab 2: Step-by-Step Implementation Guide (Tasks 1–5)](LAB2_AGENT_IDENTITY_MANUAL.md#4-step-by-step-lab-manual)**
 
 ---
 
@@ -126,4 +134,6 @@ flowchart TD
 
 ---
 
-For complete step-by-step commands, configurations, and deep-dive code walkthroughs, read the **[Comprehensive Lab Manual](LAB_MANUAL.md)**.
+For complete step-by-step commands, configurations, and deep-dive code walkthroughs, read:
+- **[Lab 1: Enterprise Multi-Agent Code Assistant Manual](LAB_MANUAL.md)**
+- **[Lab 2: Agent Identity Foundations & Auth Manager Manual](LAB2_AGENT_IDENTITY_MANUAL.md)**
