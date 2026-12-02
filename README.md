@@ -30,6 +30,12 @@ The system unifies fragmented developer knowledge—across internal incident dat
 - **[Lab 3: End-to-End Architectural Sequence & State Workflows](LAB3_AGENT_GATEWAY_MANUAL.md#3-architectural-workflows)**
 - **[Lab 3: Step-by-Step Implementation Guide (Tasks 1–8)](LAB3_AGENT_GATEWAY_MANUAL.md#4-step-by-step-lab-manual)**
 
+### Lab 4 — Multi-Agent Observability, Cataloging, Agent Topology & Security Governance
+- **[Lab 4: Observability, Topology & Security Lab Manual](LAB4_OBSERVABILITY_SECURITY_MANUAL.md)**
+- **[Lab 4: High-Level Design (HLD) & Architectural Components](LAB4_OBSERVABILITY_SECURITY_MANUAL.md#1-high-level-design-hld)**
+- **[Lab 4: Architectural Workflows & Mermaid Sequence Diagrams](LAB4_OBSERVABILITY_SECURITY_MANUAL.md#2-architectural-workflows--sequence-diagrams)**
+- **[Lab 4: Step-by-Step Implementation Guide (Tasks 1–10)](LAB4_OBSERVABILITY_SECURITY_MANUAL.md#4-step-by-step-implementation-guide)**
+
 ---
 
 ## 🏛️ System Architecture
@@ -121,12 +127,16 @@ flowchart TD
 6. **Gemini Enterprise Publishing**: Centralizing multi-agent workflows into enterprise agent registries.
 7. **Salesforce Files & SOSL Search**: 2-Legged OAuth (client credentials) integration to search corporate ADRs in `.docx`, `.pdf`, `.txt`, and `.md` formats.
 8. **Long-Term Memory with Vertex AI Memory Bank**: Preserving durable developer facts and architectural preferences across separate conversations scoped by real user identities.
+9. **Distributed Tracing & OpenTelemetry**: End-to-end tracing spanning Reasoning Engines and Cloud Run microservices with standard semantic conventions (`agent_run`, `call_llm`, `execute_tool`).
+10. **App Hub & Agent Registry Cataloging**: Automatic cataloging of Vertex AI Reasoning Engines into App Hub and Agent Registry fleet.
+11. **Agent Topology Visualization**: Dynamically mapped multi-runtime directed dependency graphs linking root agents, Cloud Run microservices, and external MCP tools.
+12. **Zero-Trust Security & Threat Detection**: SCC AI Protection posture monitoring, IAM Policy Analyzer blast-radius auditing, least-privilege remediation, and container runtime threat detection.
 
 ---
 
 ## 🛠️ Technology Stack
 
-- **Frameworks**: Google Agent Development Kit (ADK 2.0), LangChain / LangGraph, FastAPI, Starlette.
+- **Frameworks**: Google Agent Development Kit (ADK 2.0), LangChain / LangGraph, FastAPI, Starlette, OpenTelemetry.
 - **Protocols**: Agent-to-Agent (A2A) v1.0 & v0.3 compatibility, Model Context Protocol (MCP).
 - **Google Cloud Services**:
   - Vertex AI Agent Runtime (Reasoning Engines)
@@ -136,6 +146,10 @@ flowchart TD
   - Google Kubernetes Engine (GKE)
   - Cloud Run & Cloud Build
   - GCP Skill Registry
+  - Cloud Trace & Cloud Logging
+  - Google Cloud App Hub & Agent Registry
+  - Google Cloud Agent Topology
+  - Security Command Center (SCC) AI Protection & IAM Policy Analyzer
 - **LLM / Embedding Models**: Gemini 3.5 Flash, `text-embedding-004`.
 
 ---
@@ -144,3 +158,4 @@ For complete step-by-step commands, configurations, and deep-dive code walkthrou
 - **[Lab 1: Enterprise Multi-Agent Code Assistant Manual](LAB_MANUAL.md)**
 - **[Lab 2: Agent Identity Foundations & Auth Manager Manual](LAB2_AGENT_IDENTITY_MANUAL.md)**
 - **[Lab 3: Agent Gateway, Registry, IAP & Model Armor Governance Manual](LAB3_AGENT_GATEWAY_MANUAL.md)**
+- **[Lab 4: Multi-Agent Observability, Topology & Security Governance Manual](LAB4_OBSERVABILITY_SECURITY_MANUAL.md)**
