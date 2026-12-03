@@ -36,6 +36,13 @@ The system unifies fragmented developer knowledge—across internal incident dat
 - **[Lab 4: Architectural Workflows & Mermaid Sequence Diagrams](LAB4_OBSERVABILITY_SECURITY_MANUAL.md#2-architectural-workflows--sequence-diagrams)**
 - **[Lab 4: Step-by-Step Implementation Guide (Tasks 1–10)](LAB4_OBSERVABILITY_SECURITY_MANUAL.md#4-step-by-step-implementation-guide)**
 
+### Lab 5 — Enterprise Agent Evaluation, Autoraters & Skill Hill-Climbing
+- **[Lab 5: Evaluation & Hill-Climbing Lab Manual](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md)**
+- **[Lab 5: High-Level Design (ADK Agent & Vertex AI GEAP)](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md#2-high-level-design-hld)**
+- **[Lab 5: Architectural Workflows & Sequence Diagrams](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md#3-architectural-workflows--sequence-diagrams)**
+- **[Lab 5: Step-by-Step Implementation Guide](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md#4-step-by-step-lab-execution-manual)**
+- **[Lab 5: Autorater Reliability & Krippendorff's Alpha Deep Dive](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md#5-evaluation-metrics--statistical-rigor-deep-dive)**
+
 ---
 
 ## 🏛️ System Architecture
