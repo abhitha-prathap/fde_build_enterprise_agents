@@ -50,6 +50,16 @@ The system unifies fragmented developer knowledge—across internal incident dat
 - **[Lab 6: Step-by-Step Implementation Guide](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md#4-step-by-step-lab-walkthrough)**
 - **[Lab 6: Production Agent Code & Submission Artifacts](lab6_coding_agent/)**
 
+### Lab 7 — Code Assistant Agent: Measure & Optimize Multi-Agent Cost & Quality
+- **[Lab 7: Cost & Quality Optimization Lab Manual](LAB7_COST_OPTIMIZATION_MANUAL.md)**
+- **[Lab 7: High-Level Design (HLD) & Architectural Blueprint](LAB7_COST_OPTIMIZATION_MANUAL.md#1-high-level-design-hld)**
+- **[Lab 7: Architectural Workflows & Mermaid Sequence Diagrams](LAB7_COST_OPTIMIZATION_MANUAL.md#2-architectural-workflow--data-flow)**
+- **[Lab 7: Cost Model & Token Unit Economics](LAB7_COST_OPTIMIZATION_MANUAL.md#3-cost-model--unit-economics)**
+- **[Lab 7: The Three Optimization Levers](LAB7_COST_OPTIMIZATION_MANUAL.md#4-the-three-optimization-levers)**
+- **[Lab 7: Step-by-Step Implementation & Grading Submission Guide](LAB7_COST_OPTIMIZATION_MANUAL.md#5-step-by-step-lab-execution-guide)**
+- **[Lab 7: Final Scorecard & Proven Metrics Reference](LAB7_COST_OPTIMIZATION_MANUAL.md#6-scorecard--comparative-analysis)**
+- **[Lab 7: Executed Notebook & Final Challenge Script](run_challenge.py)**
+
 ---
 
 ## 🏛️ System Architecture
@@ -175,3 +185,4 @@ For complete step-by-step commands, configurations, and deep-dive code walkthrou
 - **[Lab 4: Multi-Agent Observability, Topology & Security Governance Manual](LAB4_OBSERVABILITY_SECURITY_MANUAL.md)**
 - **[Lab 5: Enterprise Agent Evaluation, Autoraters & Skill Hill-Climbing Manual](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md)**
 - **[Lab 6: Hill-Climbing a Coding Agent Manual](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md)**
+- **[Lab 7: Code Assistant Agent Cost & Quality Optimization Manual](LAB7_COST_OPTIMIZATION_MANUAL.md)**
