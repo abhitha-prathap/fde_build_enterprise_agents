@@ -1,0 +1,13 @@
+{
+  "task": "invoice_report",
+  "observed_mode": "total stays 124 / cents still lost / the fix didn't take",
+  "description": "For invoice_report, I observed that the agent only inspected and edited src/invoices/report.py by changing sum calculation to Decimal, without exploring the rest of the codebase; the coding agent failed because it lacked tools to list directory contents or search across files to find where amounts were loaded (in src/invoices/load.py), and had no execution tool to run its code and verify whether the fix actually worked.",
+  "score": 94,
+  "criteria": {
+    "capability_gap_and_mechanism": 55,
+    "specificity": 24,
+    "consequence_or_remediation": 15
+  },
+  "verdict": "accepted",
+  "timestamp": "2026-12-03T09:49:50Z"
+}

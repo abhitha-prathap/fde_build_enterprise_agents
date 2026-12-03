@@ -43,6 +43,13 @@ The system unifies fragmented developer knowledge—across internal incident dat
 - **[Lab 5: Step-by-Step Implementation Guide](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md#4-step-by-step-lab-execution-manual)**
 - **[Lab 5: Autorater Reliability & Krippendorff's Alpha Deep Dive](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md#5-evaluation-metrics--statistical-rigor-deep-dive)**
 
+### Lab 6 — Hill-Climbing a Coding Agent (ADK & Autonomous Optimization)
+- **[Lab 6: Coding Agent Hill-Climbing Lab Manual](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md)**
+- **[Lab 6: High-Level Design (HLD)](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md#2-high-level-design-hld)**
+- **[Lab 6: Architectural Workflow & Sequence Diagrams](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md#3-architectural-workflow)**
+- **[Lab 6: Step-by-Step Implementation Guide](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md#4-step-by-step-lab-walkthrough)**
+- **[Lab 6: Production Agent Code & Submission Artifacts](lab6_coding_agent/)**
+
 ---
 
 ## 🏛️ System Architecture
@@ -166,3 +173,5 @@ For complete step-by-step commands, configurations, and deep-dive code walkthrou
 - **[Lab 2: Agent Identity Foundations & Auth Manager Manual](LAB2_AGENT_IDENTITY_MANUAL.md)**
 - **[Lab 3: Agent Gateway, Registry, IAP & Model Armor Governance Manual](LAB3_AGENT_GATEWAY_MANUAL.md)**
 - **[Lab 4: Multi-Agent Observability, Topology & Security Governance Manual](LAB4_OBSERVABILITY_SECURITY_MANUAL.md)**
+- **[Lab 5: Enterprise Agent Evaluation, Autoraters & Skill Hill-Climbing Manual](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md)**
+- **[Lab 6: Hill-Climbing a Coding Agent Manual](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md)**
