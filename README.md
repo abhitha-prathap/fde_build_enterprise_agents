@@ -60,6 +60,14 @@ The system unifies fragmented developer knowledge—across internal incident dat
 - **[Lab 7: Final Scorecard & Proven Metrics Reference](LAB7_COST_OPTIMIZATION_MANUAL.md#6-scorecard--comparative-analysis)**
 - **[Lab 7: Executed Notebook & Final Challenge Script](run_challenge.py)**
 
+### Lab 8 — Sensitive Data Protection (SDP) for Enterprise Agents, Connectors & NotebookLM
+- **[Lab 8: Sensitive Data Protection Lab Manual, HLD & Implementation Guide](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md)**
+- **[Lab 8: High-Level Design (HLD) & Threat Mitigation](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md#1-high-level-design-hld)**
+- **[Lab 8: Architectural Workflows & End-to-End Sequence Diagrams](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md#2-architectural-workflows--sequence-diagrams)**
+- **[Lab 8: Configuration & Schema Reference](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md#3-configuration--schema-reference)**
+- **[Lab 8: Step-by-Step Implementation Guide (Tasks 1–6)](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md#4-step-by-step-implementation-guide)**
+- **[Lab 8: Verification & Validation Runbook](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md#5-verification--validation-runbook)**
+
 ---
 
 ## 🏛️ System Architecture
@@ -186,3 +194,4 @@ For complete step-by-step commands, configurations, and deep-dive code walkthrou
 - **[Lab 5: Enterprise Agent Evaluation, Autoraters & Skill Hill-Climbing Manual](LAB5_AUTORATER_HILLCLIMBING_MANUAL.md)**
 - **[Lab 6: Hill-Climbing a Coding Agent Manual](LAB6_HILLCLIMBING_CODING_AGENT_MANUAL.md)**
 - **[Lab 7: Code Assistant Agent Cost & Quality Optimization Manual](LAB7_COST_OPTIMIZATION_MANUAL.md)**
+- **[Lab 8: Sensitive Data Protection for Enterprise Agents & NotebookLM](LAB8_SENSITIVE_DATA_PROTECTION_MANUAL.md)**
